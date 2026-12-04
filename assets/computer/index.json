@@ -1,0 +1,9 @@
+{
+  "id": "computer",
+  "name": "Computer",
+  "type": "model",
+  "author": "EmirE",
+  "file": "computer.dnf",
+  "thumbnail": "thumbnail.png",
+  "place-location": "game.Workspace"
+}
