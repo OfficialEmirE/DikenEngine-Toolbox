@@ -1,5 +1,14 @@
 [
   {
+    "id": "computer",
+    "name": "Computer",
+    "type": "model",
+    "author": "EmirE",
+    "file": "computer/computer.dnf",
+    "thumbnail": "computer/thumbnail.png",
+    "place-location": "game.Workspace"
+  },
+  {
     "id": "tree",
     "name": "Tree",
     "type": "model",
